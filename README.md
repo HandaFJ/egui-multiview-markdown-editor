@@ -1,5 +1,9 @@
 # MultiView Markdown Editor
 
+|<img width="1034" height="1728" alt="app_0" src="https://github.com/user-attachments/assets/ca6d9bc6-0f4b-4cf0-85ac-e708107126fc" />|<img width="1034" height="1728" alt="app_1" src="https://github.com/user-attachments/assets/b3723230-8d82-4447-8bc2-28cdc5b4b524" />|
+|---|---|
+|編集画面|プレビュー画面|
+
 編集ウィンドウとプレビューウィンドウを分けて使える、Rust 製のデスクトップ Markdown エディタです。
 プレビューを別モニターに置いて、仕上がりを確認しながら執筆できます。
 
@@ -69,7 +73,7 @@ eframe と egui_commonmark は、対応するバージョンを組み合わせ�
 ## 備考
 
 - 日本語フォントは OS にインストールされたものを読み込みます。表示されない場合は `src/fonts.rs` の候補にパスを追加してください。
-- 日本語が英字より少し上にずれて表示されることがあります（[egui #8802](https://github.com/emilk/egui/issues/8802)）。`FontTweak` の `y_offset_factor` で調整できます。
+- 日本語が英字より少し上にずれて表示されることがあります。`FontTweak` の `y_offset_factor` で調整できます。
 - 画像の表示には対応していません。
 - エディタ側のシンタックスハイライトはありません。
 - ウィンドウの位置とサイズは保存されません。
