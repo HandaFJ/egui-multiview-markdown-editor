@@ -1,0 +1,13 @@
+# Rust / Cargo ビルド成果物
+/target
+
+# OS一時ファイル
+.DS_Store
+Thumbs.db
+
+# エディタ / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
